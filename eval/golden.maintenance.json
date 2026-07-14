@@ -1,0 +1,48 @@
+{
+  "maintenanceIntake": {
+    "housePlumbing": {
+      "input": "I have a house, need plumbing maintenance, budget $500, prefer DIY",
+      "expected": {
+        "homeType": "house",
+        "maintenanceNeeds": ["plumbing"],
+        "diyPreference": "diy"
+      }
+    },
+    "apartmentHVAC": {
+      "input": "Apartment, need HVAC maintenance, budget $300, prefer professional",
+      "expected": {
+        "homeType": "apartment",
+        "maintenanceNeeds": ["hvac"],
+        "diyPreference": "professional"
+      }
+    }
+  },
+  "taskSearch": {
+    "hvacTasks": {
+      "input": "Find HVAC maintenance tasks",
+      "expected": {
+        "category": "hvac"
+      }
+    },
+    "plumbingTasks": {
+      "input": "Find plumbing maintenance tasks",
+      "expected": {
+        "category": "plumbing"
+      }
+    }
+  },
+  "taskSchedule": {
+    "hvacSchedule": {
+      "input": {
+        "category": "hvac",
+        "timeframe": "monthly",
+        "budget": 500,
+        "diyPreference": "diy"
+      },
+      "expected": {
+        "category": "hvac",
+        "scheduleLength": 1
+      }
+    }
+  }
+}
